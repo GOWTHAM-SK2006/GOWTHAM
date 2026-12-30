@@ -49,7 +49,9 @@ export const experiences: ExperienceEntry[] = [
 export const education = {
   degree: "Bachelor of Engineering — Computer Science and Engineering",
   specialization: "Artificial Intelligence and Machine Learning",
-  institution: "Your Institution Name",   // ← update with your college name
-  location: "India",
-  expectedGraduation: "2026",             // ← update if needed
+  institution: "Sri Sairam Engineering College",
+  location: "Chennai, Tamil Nadu, India",
+  batch: "2024 – 2028",
+  expectedGraduation: "2028",
 };
+
